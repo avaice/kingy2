@@ -1,7 +1,7 @@
 - Kingy originで良かった以下設計を引き継ぎたい
   - Webベースアプリケーション
     - アプリやロジックをHTML+JSで記述できる
-    - JSの``kingy`` object 経由でシステムにアクセスできる
+    - JSの`kingy` object 経由でシステムにアクセスできる
   - システムコールの権限設計
     - READ, WRITE, EXTERNAL(USBとかLANとかサウンドとか),UPDATEなど
     - 一部システムコールには、署名済みのアプリである必要がある（改ざん防止）
@@ -18,7 +18,6 @@
     - Kingyへの依存を無くして独立したプロジェクトにする
     - コードベースがデカすぎるので、これ以上Kingyと絡ませたくない
     - かなり軽量なエンジンなので、他の組み込み用途でも使えそう
-    - KingyではなくWindowManagerがI3, WebTravelerに依存する形が良さそう
   - Kingy Application SDK
     - Kingyアプリの開発手法を統一・体系化しておきたい
     - インストーラーを用意したい
